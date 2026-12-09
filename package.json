@@ -1,0 +1,18 @@
+{
+  "name": "text-norm",
+  "version": "0.1.0",
+  "description": "零依赖的文本编码与换行符规范化工具:探测 BOM/编码/CRLF-LF、检查与原地修正、逐行 diff",
+  "type": "module",
+  "bin": { "text-norm": "./cli.js" },
+  "exports": {
+    ".": "./lib/detect.js",
+    "./detect": "./lib/detect.js",
+    "./normalize": "./lib/normalize.js"
+  },
+  "files": ["cli.js", "lib/"],
+  "scripts": { "test": "node test/run.mjs" },
+  "keywords": ["encoding", "line-endings", "crlf", "lf", "bom", "utf-8", "normalizer", "cli", "zero-dependencies"],
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/JAKE1266/text-norm.git" }
+}
