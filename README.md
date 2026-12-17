@@ -1,3 +1,4 @@
+> **宸插苟鍏?[devkit](https://github.com/JAKE1266/devkit)锛岃浣跨敤 `devkit norm`** 鈥?鏈粨搴撲繚鐣欎负鍘嗗彶鍙傝€冦€俙n
 # text-norm
 
 > 零依赖的文本编码 / 换行符探测与规范化工具 —— 找出 CRLF/LF 混用、BOM、行尾空白、Tab 缩进，检查或原地修正。
