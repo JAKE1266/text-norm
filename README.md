@@ -1,5 +1,7 @@
-> **宸插苟鍏?[devkit](https://github.com/JAKE1266/devkit)锛岃浣跨敤 `devkit norm`** 鈥?鏈粨搴撲繚鐣欎负鍘嗗彶鍙傝€冦€俙n
 # text-norm
+
+> **已并入 [devkit](https://github.com/JAKE1266/devkit)，请使用 `devkit norm`** — 本仓库保留为历史参考。
+> **Merged into [devkit](https://github.com/JAKE1266/devkit)** — use `devkit norm` (zero-dependency Node.js CLI).
 
 > 零依赖的文本编码 / 换行符探测与规范化工具 —— 找出 CRLF/LF 混用、BOM、行尾空白、Tab 缩进，检查或原地修正。
 
